@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const quizQuestions = [
+            {ques:"which gas do humans need to breathe?",
+            ans: "oxygen"},
+            {ques:"which planet is closet to the sun",
+            ans:"mercury"},
+            {ques:"what is the chemical formula for water",
+            ans:"h2o"},
+            {ques:"what is the process by which plants make their food?",
+            ans:"photosynthesis"},
+            {ques:"which is the largest ocean on Earth?",
+            ans:"pacific ocean"},
+            {ques:"how many plants are in our solar system?",
+            ans:"8"},
+            {ques:"what is Earth's natural satellite",
+            ans:"moon"},
+            {ques:"how many teeth does a typical adult have?",
+            ans:"32"},
+            {ques:"which is the tallest mountain in the world?",
+            ans:"mount everest"},
+            {ques:"what is often called the brain of a cmputer?",
+            ans:"cpu"},
+
+        ];
+
+        function runQuiz(){
+            let score = 0;
+            for (let i=0; i<quizQuestions.length; i++){
+                const userInput= prompt(quizQuestions[i].ques);
+
+                const userAnswer = userInput ===null 
+                ? ""
+                : userInput.toLowerCase().trim();
+
+                if(userAnswer === quizQuestions[i].ans){
+                    score++;
+                    alert("Correct!");
+
+                }else{
+                    alert("Incorrect. The correct answer is:"+ quizQuestions[i].answer);
+                }
+            }
+            alert("quiz complete! your score is" + score + "out of" + quizQuestions.length+ ".")
+        }
+        // runQuiz();
+    </script>
+    
+</body>
+</html>
